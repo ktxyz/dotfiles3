@@ -1,0 +1,8 @@
+# Needed by install.sh and the configs in home/.
+base-devel               # make and cc for src/
+git
+stow
+inetutils                # hostname
+ghostty
+ttf-jetbrains-mono-nerd
+wireplumber              # wpctl, used by src/status

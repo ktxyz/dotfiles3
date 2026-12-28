@@ -1,0 +1,22 @@
+zsh
+zsh-autosuggestions       # grey suggestion from history
+zsh-completions
+zsh-syntax-highlighting
+tmux
+lazygit                   # Ctrl+Space g in tmux
+neovim
+wl-clipboard              # system clipboard in neovim and tmux
+fzf                       # fuzzy search in zsh and neovim
+fd
+ripgrep
+bat
+eza
+zoxide                    # z: jump to a folder used before
+tree-sitter-cli           # builds highlighting parsers for neovim
+# Language servers for neovim; rust-analyzer comes with rustup, zls with zig.
+clang                     # clangd
+pyright
+ruff                      # python formatting and lint
+shader-slang              # slangd
+glslang                   # shader checks in neovim
+texlab

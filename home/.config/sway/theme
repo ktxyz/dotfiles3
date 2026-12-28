@@ -1,0 +1,13 @@
+# Vesper. Colors and sizes; replace with the output of theme-editor.html.
+set $bg #101010
+set $fg #ffffff
+set $dim #7e7e7e
+set $inactive #282828
+set $accent #ffc799
+set $red #ff8080
+set $green #99ffe4
+set $yellow #e6b99d
+set $blue #aca1cf
+set $gaps 8
+set $border 2
+set $bar_position top

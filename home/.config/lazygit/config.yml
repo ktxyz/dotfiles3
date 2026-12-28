@@ -1,0 +1,18 @@
+# Opened with Ctrl+Space g in tmux. ? shows all keys.
+gui:
+  border: single
+  showRandomTip: false
+  theme:
+    activeBorderColor: ['#ffc799', bold]
+    inactiveBorderColor: ['#505050']
+    searchingActiveBorderColor: ['#99ffe4', bold]
+    optionsTextColor: ['#a0a0a0']
+    selectedLineBgColor: ['#3a3a3a']
+    inactiveViewSelectedLineBgColor: ['#1c1c1c']
+    unstagedChangesColor: ['#ff8080']
+    defaultFgColor: ['#ffffff']
+os:
+  editPreset: nvim
+disableStartupPopups: true
+update:
+  method: never # pacman does this

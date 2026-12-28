@@ -1,0 +1,8 @@
+theme = Vesper
+font-family = JetBrainsMono NF
+background-opacity = 0.88
+window-padding-x = 10
+window-padding-y = 8
+# The desktop draws the frame: a title bar in Plasma, a thin border in sway.
+window-decoration = server
+app-notifications = no-clipboard-copy

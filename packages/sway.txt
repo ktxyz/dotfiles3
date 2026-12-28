@@ -1,0 +1,5 @@
+sway
+swaybg      # wallpaper
+fuzzel      # launcher
+grim        # screenshots
+slurp       # select a region for grim
